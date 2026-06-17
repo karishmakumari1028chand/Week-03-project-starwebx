@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.game-card {
+  background: #ffffff;
+  padding: 32px 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  width: 360px;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 0;
+  color: #333;
+}
+
+.instructions {
+  color: #666;
+  font-size: 14px;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+#guessInput {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #764ba2;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #5e3a82;
+}
+
+#newGameBtn {
+  background: #444;
+  margin-top: 8px;
+}
+
+#newGameBtn:hover {
+  background: #222;
+}
+
+.message {
+  font-weight: bold;
+  font-size: 16px;
+  min-height: 24px;
+}
+
+.too-high {
+  color: #d9534f;
+}
+
+.too-low {
+  color: #f0ad4e;
+}
+
+.correct {
+  color: #2e7d32;
+}
+
+#historyList {
+  text-align: left;
+  padding-left: 20px;
+  max-height: 120px;
+  overflow-y: auto;
+}
